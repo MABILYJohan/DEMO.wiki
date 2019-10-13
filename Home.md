@@ -17,3 +17,7 @@ Application Qt dessinant un moteur animé en 3D (C++ & OpenGL).
 Application Qt transformant en image les données d'un fichier CSV (C++).
 
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/visualisation_augmentee/visu_augmentee.png)
+
+# TER - Recalage de nuages de points multi-vues issus d'un scanner à main
+Travaux encadré de recherche (TER) consistant à procéder à des tests de recalages de nuages de points issus de pièces d'usinage (C++ & PCL).
+Le pdf est disponible dans l'onglet code
