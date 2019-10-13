@@ -2,8 +2,8 @@
 Ce dépot sert à montrer quelques projets liés à de l'informatique graphique.
 Les programmes peuvent directement être téléchargés et utilisés dans l'onglet code.
 
-# Modélisation d'un carreaux de bézier en 3D
-Application Qt permettant la génération semi-aléatoire d'un carreaux debézier paramétrable (C++ & OpenGL).
+# Modélisation d'un carreau de bézier en 3D
+Application Qt permettant la génération semi-aléatoire d'un carreau de bézier paramétrable (C++ & OpenGL).
 
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Modelisation_carreaux_B%C3%A9zier_3D/carreaux_bezier.png)
 
