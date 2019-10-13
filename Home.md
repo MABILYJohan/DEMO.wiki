@@ -1,6 +1,6 @@
 # À propos
 Ce dépot sert à montrer quelques projets liés à de l'informatique graphique.
-Les programmes peuvent directement être téléchargés et utilisés dans la partie code.
+Les programmes peuvent directement être téléchargés et utilisés dans l'onglet code.
 
 # Modélisation d'un carreaux de bézier en 3D
 
