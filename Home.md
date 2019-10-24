@@ -28,4 +28,10 @@ Le pdf est disponible dans l'onglet code
 
 Application Qt (avec OpenGL et OpenMesh) permettant d'appliquer des courbures moyennes ou gaussiennes sur un maillage et de visualiser directement le résultat sur ce dernier.(C++)
 
+![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Operations_sur_maillages/Courbure_moyennes__et_gaussiennes/Courbures.png)
 
+## Décimation sur maillages
+
+Application Qt (avec OpenGL et OpenMesh) permettant d'appliquer une simplification par décimation d'arêtes sur un maillage et de visualiser directement le résultat sur ce dernier.(C++)
+
+![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Operations_sur_maillages/Decimation_de_maillage/Decimation.png)
