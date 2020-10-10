@@ -34,8 +34,9 @@ Le pdf est disponible dans l'onglet code.
 
 Projet de recherche réalisé en C++ OpenGL, avec Qt et OpenMesh.
 Consiste à utiliser un algorithme de livewire 3D pour segmenter des parties ciblées d'un maillage.
-![Image Segmentation Livewire 3D](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire/Segmentation3DLivewire.PNG)
 [Pdf et diapo](https://github.com/MABILYJohan/DEMO/tree/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire)
+![Image Segmentation Livewire 3D](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire/Segmentation3DLivewire.PNG)
+
 
 # Opérations sur maillages
 
