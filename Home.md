@@ -21,6 +21,7 @@ Application Qt transformant en image les données d'un fichier CSV (C++).
 # TER - Recalage de nuages de points multi-vues issus d'un scanner à main
 Travaux encadré de recherche (TER) consistant à procéder à des tests de recalages de nuages de points issus de pièces d'usinage (C++ & PCL).
 Le pdf est disponible dans l'onglet code.
+[Pdf et diapo](https://github.com/MABILYJohan/DEMO/tree/master/TER_Recalage_nuage_de_points)
 
 # Opérations sur maillages
 
