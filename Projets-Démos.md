@@ -6,6 +6,7 @@ Les programmes peuvent directement être téléchargés et utilisés dans l'ongl
 
 Projet de recherche réalisé en C++ OpenGL, avec Qt et OpenMesh.
 Consiste à retrouver des parties définies d'un nuage de point sur le maillage correspondant, et de segmenter les parties trouvées sur le maillage avec un algorithme de Livewire 3D.
+
 [Pdf et diapo](https://github.com/MABILYJohan/DEMO/tree/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire)
 ![Image Segmentation Livewire 3D](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire/Segmentation3DLivewire.PNG)
 
@@ -15,12 +16,8 @@ Application Qt permettant la génération semi-aléatoire d'un carreau de bézie
 
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Modelisation_carreaux_B%C3%A9zier_3D/carreaux_bezier.png)
 
-# Simulation d'un aquarium par animation d'un banc de poisson
-Application Qt consistant à animer un banc de poissons à comportement intelligent (Boids) dans un aquarium (C++ & OpenGL).
-
 # Moteur à 4 cylindres en 3D
 Application Qt dessinant un moteur animé en 3D (C++ & OpenGL).
-
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/moteur_4_cylindres_3D/moteur_face1.png)
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/moteur_4_cylindres_3D/moteur_face2.png)
 
@@ -37,6 +34,15 @@ Travaux encadré de recherche (TER) consistant à procéder à des tests de reca
 Le pdf est disponible dans l'onglet code.
 [Pdf et diapo](https://github.com/MABILYJohan/DEMO/tree/master/TER_Recalage_nuage_de_points)
 ![Image Recalage nuage de points](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/TER_Recalage_nuage_de_points/TER_RecalageDeNuagesDePoints.PNG)
+
+
+# Simulation d'un aquarium par animation d'un banc de poisson
+Application Qt consistant à animer un banc de poissons à comportement intelligent (Boids) dans un aquarium (C++ & OpenGL).
+
+[Vidéo de démonstration](https://github.com/MABILYJohan/DEMO/blob/master/Animation%20et%20rendu%20d'un%20aquarium/AquariumBoidsDemoVideo.mp4)
+
+![Image Aquarium 3D 1](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Animation%20et%20rendu%20d'un%20aquarium/AquariumBoids_01.PNG)
+![Image Aquarium 3D 2](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Animation%20et%20rendu%20d'un%20aquarium/AquariumBoids_02.PNG)
 
 # Opérations sur maillages
 
