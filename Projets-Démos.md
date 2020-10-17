@@ -2,12 +2,20 @@
 Ce dépot a pour utilité de présenter quelques projets d'informatique graphique.
 Les programmes peuvent directement être téléchargés et utilisés dans l'onglet code.
 
+# Projet de fin d'études - Segmentation 3D par la méthode du Livewire
+
+Projet de recherche réalisé en C++ OpenGL, avec Qt et OpenMesh.
+Consiste à utiliser un algorithme de livewire 3D pour segmenter des parties ciblées d'un maillage.
+[Pdf et diapo](https://github.com/MABILYJohan/DEMO/tree/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire)
+![Image Segmentation Livewire 3D](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire/Segmentation3DLivewire.PNG)
+
 
 # Modélisation d'un carreau de bézier en 3D
 Application Qt permettant la génération semi-aléatoire d'un carreau de bézier paramétrable (C++ & OpenGL).
 
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Modelisation_carreaux_B%C3%A9zier_3D/carreaux_bezier.png)
 
+# Simulation d'un aquarium par animation d'un banc de poisson
 
 # Moteur à 4 cylindres en 3D
 Application Qt dessinant un moteur animé en 3D (C++ & OpenGL).
@@ -28,15 +36,6 @@ Travaux encadré de recherche (TER) consistant à procéder à des tests de reca
 Le pdf est disponible dans l'onglet code.
 [Pdf et diapo](https://github.com/MABILYJohan/DEMO/tree/master/TER_Recalage_nuage_de_points)
 ![Image Recalage nuage de points](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/TER_Recalage_nuage_de_points/TER_RecalageDeNuagesDePoints.PNG)
-
-
-# Projet de fin d'études - Segmentation 3D par la méthode du Livewire
-
-Projet de recherche réalisé en C++ OpenGL, avec Qt et OpenMesh.
-Consiste à utiliser un algorithme de livewire 3D pour segmenter des parties ciblées d'un maillage.
-[Pdf et diapo](https://github.com/MABILYJohan/DEMO/tree/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire)
-![Image Segmentation Livewire 3D](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Projet%20de%20fin%20d'%C3%A9tudes%20-%20Segmentation%203D%20par%20la%20m%C3%A9thode%20du%20Livewire/Segmentation3DLivewire.PNG)
-
 
 # Opérations sur maillages
 
