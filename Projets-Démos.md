@@ -2,8 +2,6 @@
 Ce dépôt a pour utilité de présenter quelques projets d'informatique graphique.
 La plupart des applications peuvent directement être téléchargées et utilisées dans l'onglet code.
 
-* [[Décimation sur maillage|## Décimation sur maillages]]
-
 # Projet de fin d'études - Segmentation 3D par la méthode du Livewire
 
 Projet de recherche réalisé en C++ OpenGL, avec Qt et OpenMesh.
