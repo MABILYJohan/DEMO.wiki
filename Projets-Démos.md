@@ -1,6 +1,8 @@
 # À propos
-Ce dépot a pour utilité de présenter quelques projets d'informatique graphique.
-Les programmes peuvent directement être téléchargés et utilisés dans l'onglet code.
+Ce dépôt a pour utilité de présenter quelques projets d'informatique graphique.
+La plupart des applications peuvent directement être téléchargées et utilisées dans l'onglet code.
+
+* [[Décimation sur maillage|## Décimation sur maillages]]
 
 # Projet de fin d'études - Segmentation 3D par la méthode du Livewire
 
@@ -18,6 +20,7 @@ Application Qt permettant la génération semi-aléatoire d'un carreau de bézie
 
 # Moteur à 4 cylindres en 3D
 Application Qt dessinant un moteur animé en 3D (C++ & OpenGL).
+
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/moteur_4_cylindres_3D/moteur_face1.png)
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/moteur_4_cylindres_3D/moteur_face2.png)
 
@@ -31,8 +34,9 @@ Application Qt transformant en image les données d'un fichier CSV (C++).
 # Travaux encadrés de recherche - Recalage de nuages de points multi-vues issus d'un scanner à main
 
 Travaux encadré de recherche (TER) consistant à procéder à des tests de recalages de nuages de points issus de pièces d'usinage (C++ & PCL).
-Le pdf est disponible dans l'onglet code.
+
 [Pdf et diapo](https://github.com/MABILYJohan/DEMO/tree/master/TER_Recalage_nuage_de_points)
+
 ![Image Recalage nuage de points](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/TER_Recalage_nuage_de_points/TER_RecalageDeNuagesDePoints.PNG)
 
 
