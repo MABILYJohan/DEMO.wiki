@@ -1,1 +1,0 @@
-# Projet d'animation et de rendu d'un aquarium 3D simulant le comportement d'un banc de poissons
