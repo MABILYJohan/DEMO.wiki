@@ -17,7 +17,7 @@ Application Qt permettant la génération semi-aléatoire d'un carreau de bézie
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/Modelisation_carreaux_B%C3%A9zier_3D/carreaux_bezier.png)
 
 # Moteur à 4 cylindres en 3D
-Application Qt dessinant un moteur animé en 3D (C++ & OpenGL).
+Application Qt dessinant un moteur animé en 3D temps réel (C++ & OpenGL).
 
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/moteur_4_cylindres_3D/moteur_face1.png)
 ![](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/moteur_4_cylindres_3D/moteur_face2.png)
@@ -38,7 +38,7 @@ Travaux encadré de recherche (TER) consistant à procéder à des tests de reca
 ![Image Recalage nuage de points](https://raw.githubusercontent.com/MABILYJohan/DEMO/master/TER_Recalage_nuage_de_points/TER_RecalageDeNuagesDePoints.PNG)
 
 
-# Simulation d'un aquarium par animation d'un banc de poisson
+# Simulation d'un aquarium 3D temps réel, par animation d'un banc de poisson
 Application Qt consistant à animer un banc de poissons à comportement intelligent (Boids) dans un aquarium (C++ & OpenGL).
 
 [Vidéo de démonstration](https://github.com/MABILYJohan/DEMO/blob/master/Animation%20et%20rendu%20d'un%20aquarium/AquariumBoidsDemoVideo.mp4)
